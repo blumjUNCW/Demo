@@ -1,0 +1,35 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA mapsgfk.us
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote mapsgfk.us (12 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA us
+
+
+NOTE: Read 12 rows from mapsgfk.us.
+NOTE: Wrote us (12 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS Graphics settings reset to defaults.
+NOTE: ODS Graphics image-name index reset.
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: PROC SGPLOT data=us
+
+NOTE: PROC SGPLOT output written to: ./ods_output/SESUG.svg
+NOTE: ODS Graphics settings reset to defaults.
+NOTE: ODS Graphics image-name index reset.
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: PROC SGPLOT data=us
+
+NOTE: PROC SGPLOT output written to: ./ods_output/SEASUG.svg
+NOTE: PROC PRINT data=us
+
+NOTE: PROC PRINT completed: 12 observations printed, 7 variables

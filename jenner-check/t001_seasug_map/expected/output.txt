@@ -1,0 +1,16 @@
+
+  Obs  statecode  ID  Segment       x     y  polygon     org
+-----  ---------  --  -------  ------  ----  -------  ------
+    1  NY          1        1   -75.5    42  1-1      SEASUG
+    2  NY          1        1     -75  42.5  1-1      SEASUG
+    3  NY          1        1   -74.5    42  1-1      SEASUG
+    4  NY          1        1   -75.5    42  1-1      SEASUG
+    5  GA          2        1   -83.5    32  2-1      SESUG
+    6  GA          2        1     -83  32.5  2-1      SESUG
+    7  GA          2        1   -82.5    32  2-1      SESUG
+    8  GA          2        1   -83.5    32  2-1      SESUG
+    9  CA          3        1  -120.5    37  3-1      Other
+   10  CA          3        1    -120  37.5  3-1      Other
+   11  CA          3        1  -119.5    37  3-1      Other
+   12  CA          3        1  -120.5    37  3-1      Other
+
