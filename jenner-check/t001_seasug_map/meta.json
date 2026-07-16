@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_seasug_map",
+  "source_file": "SEASUG Map.sas",
+  "source_blob_sha": "9681859efbe517124b5283986a3ac269378d6f56",
+  "source_commit": "2db420c4a0b846cb197521f928e6317ad1430ede",
+  "notes": "SEASUG Map.sas classifies MAPSGFK.US state-boundary polygons into SEASUG/SESUG/Other via the script's own catx()+select() logic, then renders two PROC SGPLOT POLYGON choropleth maps. MAPSGFK.US is SAS's licensed state-boundary map dataset and isn't available on Jenner, so autoexec.sas mocks a MAPSGFK.US-shaped dataset (statecode/ID/Segment/x/y) with boundary points for three states, one per branch of the script's own SELECT (NY->SEASUG, GA->SESUG, CA->Other). script.sas is otherwise the original file verbatim, with gpath redirected from '~' to a relative ./output so ODS graphics land inside the run's working directory."
+}
